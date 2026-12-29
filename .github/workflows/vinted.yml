@@ -1,10 +1,12 @@
 name: Vinted Bot
 
 on:
-  schedule:
-    # Horas en UTC. España en verano = UTC+2, en invierno = UTC+1.
-    # Escaneos: cada 10 minutos
-    - cron: "*/10 * * * *"
+  # PAUSADO el 29 dic 2026: Vinted devuelve 403 al escaneo desde el 18 dic 2026.
+  # Para reactivar: descomenta el bloque schedule y ejecuta `gh workflow enable vinted.yml`.
+  # schedule:
+  #   # Horas en UTC. España en verano = UTC+2, en invierno = UTC+1.
+  #   # Escaneos: cada 10 minutos
+  #   - cron: "*/10 * * * *"
   workflow_dispatch:   # permite lanzarlo a mano desde GitHub para probar
 
 permissions:
